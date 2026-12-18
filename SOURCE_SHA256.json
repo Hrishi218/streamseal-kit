@@ -1,0 +1,24 @@
+{
+  "version": "nsv1.3",
+  "scope": "native-installer-source-only",
+  "files": {
+    "INSTALLER_SOURCE.md": "0b772de5388854fbff365d0d6023255cc7abad20469ff87c0203d2aa3b6de000",
+    "NativeInstaller/src/com/hrirake/ninesols/installer/BootstrapActivity.java": "66dbfcfd48b174110ec5c1568ace5534823846f5b79fa860ea08eb2b7be7024d",
+    "NativeInstaller/src/com/hrirake/ninesols/installer/DownloadOptions.java": "fd58cd95daa774e1a8ecdf71bc0f0b6795eafc233a4fce6700220811401b63e7",
+    "NativeInstaller/src/com/hrirake/ninesols/installer/ExternalInput.java": "45cfabccc7cf433857b6cedefa89c9ca0b4612e68e61548c4c0948877b97c221",
+    "NativeInstaller/src/com/hrirake/ninesols/installer/GameActivity.java": "145425ffd9bcb32e054d64ee767383d3e1d41b4d9397a242cad8ce34a69ce732",
+    "NativeInstaller/src/com/hrirake/ninesols/installer/GameFrame.java": "030d7af77a091b75fc700eed0b69de109adbcf4f3961829fde923fc765182425",
+    "NativeInstaller/src/com/hrirake/ninesols/installer/InstallerCore.java": "f74d02897f4c1addf3f9b320a576284fdbbd6bd24835564b8138985e967007ce",
+    "NativeInstaller/src/com/hrirake/ninesols/installer/InstallerPreferences.java": "71d846c235fa5e45356d863151a8f5d6147c66c312f0d4b52cdb11c547e0fbfd",
+    "NativeInstaller/src/com/hrirake/ninesols/installer/InstallerRuntime.java": "bd57df40e382f5ad25251954a4a4f7b1ffe33244e05948280bd1b56293b23f3b",
+    "NativeInstaller/src/com/hrirake/ninesols/installer/InstallerService.java": "5def2741088ef51d732b45ed1512864c8424c304647d63b6ceadc1b8c260e6b7",
+    "NativeInstaller/src/com/hrirake/ninesols/installer/VerifiedUnityPlayerActivity.java": "c238bac91fa884ce954cead08f799ab67f324890e0bc8dfd9032e5637cf74909",
+    "Tools/audit_android_texture_payload.py": "9ea6b9bd0beccab686318d5e435306087f7fdfb7ef3307b8cff14a6fb16c6a40",
+    "Tools/build_native_installer.py": "eac219e0781dd7f71825b4ae40612f9b9566d752c4e80a5a0e9b7460254ed228",
+    "Tools/patch_reconstruction_il2cpp.py": "356b6e0bde27ede858f40ed2def26bf457f9e19663e866b89b78af7d519fc5cb",
+    "Tools/prepare_encrypted_distribution.py": "7758d095443d18dc06e85720cb2e7adba4196ac46ff8030bbd68ebb248c5e8bf",
+    "Tools/publish_installer_release.py": "70f3ab367926af62138a9524a4bd5617f0954f1bdab3423cadbc2dc6ef903126",
+    "Tools/release_privacy.py": "90769c3d3c5b1cc20e2941f0ce8d613d440125cbb61dd6449849cbc765d67ccf",
+    "Tools/verify_encrypted_distribution.py": "2b08be5f03719dd04a0d83537a2fee2afe00cc1ab8ff63da835a5c8d96eb1c27"
+  }
+}
