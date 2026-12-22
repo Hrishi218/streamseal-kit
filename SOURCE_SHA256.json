@@ -1,0 +1,32 @@
+{
+  "version": "nsv1.4",
+  "scope": "native-installer-source-only",
+  "files": {
+    "INSTALLER_SOURCE.md": "e3a2052b9a00293f1ff0fe0380c0ded2209b65af219b4e5dd86fc7782a363c03",
+    "NativeInstaller/port-links.json": "c655b8464f1cb3f76d975c9a7ac89718b753fa45ac827a501589205f86133b56",
+    "NativeInstaller/src/com/hrirake/ninesols/installer/BootstrapActivity.java": "60567ff4d541642bfd82069009a48689e45630b5d9d6f5f063379575d0810f1d",
+    "NativeInstaller/src/com/hrirake/ninesols/installer/DownloadOptions.java": "fd58cd95daa774e1a8ecdf71bc0f0b6795eafc233a4fce6700220811401b63e7",
+    "NativeInstaller/src/com/hrirake/ninesols/installer/ExternalInput.java": "abb436aff7a809522dbef4809af57f647aaf326dca275cc91385fa02adc5c659",
+    "NativeInstaller/src/com/hrirake/ninesols/installer/GameActivity.java": "cc0deb8abbcc2a8aa15ee6d450a3f501eace7a4d0a69af5d36a287f641cb81ce",
+    "NativeInstaller/src/com/hrirake/ninesols/installer/GameFrame.java": "cb08b9ec7009fe167b09da1311fbf684b44daf388cc06c22e9a6148618cfec51",
+    "NativeInstaller/src/com/hrirake/ninesols/installer/InstallerCore.java": "f74d02897f4c1addf3f9b320a576284fdbbd6bd24835564b8138985e967007ce",
+    "NativeInstaller/src/com/hrirake/ninesols/installer/InstallerPreferences.java": "71d846c235fa5e45356d863151a8f5d6147c66c312f0d4b52cdb11c547e0fbfd",
+    "NativeInstaller/src/com/hrirake/ninesols/installer/InstallerRuntime.java": "bd57df40e382f5ad25251954a4a4f7b1ffe33244e05948280bd1b56293b23f3b",
+    "NativeInstaller/src/com/hrirake/ninesols/installer/InstallerService.java": "5def2741088ef51d732b45ed1512864c8424c304647d63b6ceadc1b8c260e6b7",
+    "NativeInstaller/src/com/hrirake/ninesols/installer/PlayerBackupArchive.java": "6078048ae723d57a873ebdf6ce4894fa1f702d6f3868c7de833a9f2fe140a963",
+    "NativeInstaller/src/com/hrirake/ninesols/installer/PlayerBackupControls.java": "8f62af0872d0c5313fbf02348230a18ec56b4d6c7018aedb7363c8f588caa0b2",
+    "NativeInstaller/src/com/hrirake/ninesols/installer/PlayerBackupTransfer.java": "c1436b4702ed59cdfa78458fdc1c02337995b7d526321efefebda9c25d09c31c",
+    "NativeInstaller/src/com/hrirake/ninesols/installer/PlayerDisplayMode.java": "dc9fcc806a99ab333aed12412ec83efa2c0e2ac3f648e2565779cf21af93baf5",
+    "NativeInstaller/src/com/hrirake/ninesols/installer/PortLinks.java": "443ad54b903c88a497e0dac1b289640538dd8a44b1e830383128cde330c18eb0",
+    "NativeInstaller/src/com/hrirake/ninesols/installer/TouchInputConsent.java": "c2e4ab635fdce911b73625d56013873c3e104a7c6304be6abcebde3cbfa6dc99",
+    "NativeInstaller/src/com/hrirake/ninesols/installer/VerifiedUnityPlayerActivity.java": "0d98c5a2f2be54ae71e95f736384a11424edbef8912a5e01ec7535b6954ab873",
+    "Tools/audit_android_texture_payload.py": "9ea6b9bd0beccab686318d5e435306087f7fdfb7ef3307b8cff14a6fb16c6a40",
+    "Tools/build_native_installer.py": "25515a82dfd9b0c235543ec143717511a965d7deeec65c33fb5a38cf129956cc",
+    "Tools/patch_apk_discord_invite.py": "615a78308ecce2f9d200422b72b867ccd5c7eedf3aabbe5022e1c641dd3f4fac",
+    "Tools/patch_reconstruction_il2cpp.py": "356b6e0bde27ede858f40ed2def26bf457f9e19663e866b89b78af7d519fc5cb",
+    "Tools/prepare_encrypted_distribution.py": "7758d095443d18dc06e85720cb2e7adba4196ac46ff8030bbd68ebb248c5e8bf",
+    "Tools/publish_installer_release.py": "70f3ab367926af62138a9524a4bd5617f0954f1bdab3423cadbc2dc6ef903126",
+    "Tools/release_privacy.py": "90769c3d3c5b1cc20e2941f0ce8d613d440125cbb61dd6449849cbc765d67ccf",
+    "Tools/verify_encrypted_distribution.py": "2b08be5f03719dd04a0d83537a2fee2afe00cc1ab8ff63da835a5c8d96eb1c27"
+  }
+}
